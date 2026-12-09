@@ -512,7 +512,7 @@ docs = [
 [[package]]
 name = "coldfront-account-signup-plugin"
 version = "0.1.0"
-source = { git = "ssh://git@github.com/Tufts-Technology-Services/coldfront-account-signup-plugin.git#ccd0af673d407aba5f6d12c3c7d10879a1be0dba" }
+source = { git = "ssh://git@github.com/Tufts-Technology-Services/coldfront-account-signup-plugin.git#f8dac0ab72b7252b8b68c71649c69db5c93b3fd1" }
 dependencies = [
     { name = "coldfront" },
     { name = "coldfront-utils" },
@@ -575,7 +575,7 @@ vast = [
 [[package]]
 name = "coldfront-ticketing"
 version = "0.1.0"
-source = { git = "https://github.com/Tufts-Technology-Services/coldfront-ticketing-plugin.git#e1ed08833cde3c2ac376d7c278a357f26a524b4a" }
+source = { git = "https://github.com/Tufts-Technology-Services/coldfront-ticketing-plugin.git#6a5a4e1e1ea26e2778500fc59e067fe61000fed5" }
 dependencies = [
     { name = "coldfront" },
     { name = "coldfront-utils" },
