@@ -585,7 +585,7 @@ dependencies = [
 [[package]]
 name = "coldfront-user-management-plugin"
 version = "0.0.1"
-source = { git = "https://github.com/Tufts-Technology-Services/coldfront-user-management-plugin.git#466b7f3bd00574ec6c68edbb6bb7f3ec67cf0f4f" }
+source = { git = "https://github.com/Tufts-Technology-Services/coldfront-user-management-plugin.git#d4cb111e8336ec4b513ef2e0a06c9e89b9b4d20b" }
 dependencies = [
     { name = "coldfront" },
     { name = "coldfront-utils" },
