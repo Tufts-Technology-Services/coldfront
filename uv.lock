@@ -10,7 +10,7 @@ resolution-markers = [
 [manifest]
 overrides = [
     { name = "coldfront-storage-plugin", extras = ["starfish", "vast", "truenas"], git = "https://github.com/Tufts-Technology-Services/coldfront-storage-plugin.git" },
-    { name = "coldfront-utils", git = "https://github.com/Tufts-Technology-Services/coldfront-utils.git?rev=v0.5.0" },
+    { name = "coldfront-utils", git = "https://github.com/Tufts-Technology-Services/coldfront-utils.git?rev=v0.6.0" },
 ]
 
 [[package]]
@@ -585,15 +585,16 @@ dependencies = [
 [[package]]
 name = "coldfront-user-management-plugin"
 version = "0.0.1"
-source = { git = "https://github.com/Tufts-Technology-Services/coldfront-user-management-plugin.git#54c53e4b7b823e1ef9cf346dbd224222a8ee3ad1" }
+source = { git = "https://github.com/Tufts-Technology-Services/coldfront-user-management-plugin.git#ca588be0af2e97f2e1b7ca5872a36017305eabbb" }
 dependencies = [
     { name = "coldfront" },
+    { name = "coldfront-utils" },
 ]
 
 [[package]]
 name = "coldfront-utils"
-version = "0.5.0"
-source = { git = "https://github.com/Tufts-Technology-Services/coldfront-utils.git?rev=v0.5.0#06b75ab136895e474f3f7b3ac4c12d4e5f1189a6" }
+version = "0.6.0"
+source = { git = "https://github.com/Tufts-Technology-Services/coldfront-utils.git?rev=v0.6.0#c8d23467bb71fa4cccbab92aafead70bdc5b64f6" }
 dependencies = [
     { name = "coldfront" },
 ]
@@ -2363,7 +2364,7 @@ dependencies = [
 [[package]]
 name = "tufts-coldfront-plugins"
 version = "0.2.0"
-source = { git = "https://github.com/Tufts-Technology-Services/tufts-coldfront-plugins.git#2aff5629a87813fd090e22e702af5a9e28e58c3d" }
+source = { git = "https://github.com/Tufts-Technology-Services/tufts-coldfront-plugins.git#f4b9a3c072e68619beca8db143f54b99956529fd" }
 dependencies = [
     { name = "coldfront" },
     { name = "coldfront-billing" },
