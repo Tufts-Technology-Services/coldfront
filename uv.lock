@@ -554,7 +554,7 @@ dependencies = [
 [[package]]
 name = "coldfront-storage-plugin"
 version = "0.1.0"
-source = { git = "https://github.com/Tufts-Technology-Services/coldfront-storage-plugin.git#3dd3bde4ab7780065304ee02b347ae090336570e" }
+source = { git = "https://github.com/Tufts-Technology-Services/coldfront-storage-plugin.git#8f70220cfae02ef1db0dfcd1598a691a07d4c8bf" }
 dependencies = [
     { name = "coldfront" },
     { name = "coldfront-utils" },
