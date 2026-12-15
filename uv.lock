@@ -10,7 +10,7 @@ resolution-markers = [
 [manifest]
 overrides = [
     { name = "coldfront-storage-plugin", extras = ["starfish", "vast", "truenas"], git = "https://github.com/Tufts-Technology-Services/coldfront-storage-plugin.git" },
-    { name = "coldfront-utils", git = "https://github.com/Tufts-Technology-Services/coldfront-utils.git?rev=v0.7.0" },
+    { name = "coldfront-utils", git = "https://github.com/Tufts-Technology-Services/coldfront-utils.git?rev=v0.8.0" },
 ]
 
 [[package]]
@@ -593,8 +593,8 @@ dependencies = [
 
 [[package]]
 name = "coldfront-utils"
-version = "0.7.0"
-source = { git = "https://github.com/Tufts-Technology-Services/coldfront-utils.git?rev=v0.7.0#5a88c038f24ffcf62bf5d314e8f768c51bffc5ac" }
+version = "0.8.0"
+source = { git = "https://github.com/Tufts-Technology-Services/coldfront-utils.git?rev=v0.8.0#7cd5692fefd48ac53d972b9eac254f0070959aa2" }
 dependencies = [
     { name = "coldfront" },
 ]
