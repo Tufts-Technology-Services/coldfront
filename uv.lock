@@ -2356,7 +2356,7 @@ dependencies = [
 [[package]]
 name = "truenas-utils"
 version = "0.1.1"
-source = { git = "https://github.com/Tufts-Technology-Services/truenas-utils.git#6cbf6a173f09f0161089eae53c5ee76513a73222" }
+source = { git = "https://github.com/Tufts-Technology-Services/truenas-utils.git#be4be677a838f0b072a63f08b5468445899d316b" }
 dependencies = [
     { name = "truenas-api-client" },
 ]
