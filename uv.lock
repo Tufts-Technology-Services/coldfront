@@ -554,7 +554,7 @@ dependencies = [
 [[package]]
 name = "coldfront-storage-plugin"
 version = "0.1.0"
-source = { git = "https://github.com/Tufts-Technology-Services/coldfront-storage-plugin.git#efc8e2a8a078f59042fbc7189028001ae2974892" }
+source = { git = "https://github.com/Tufts-Technology-Services/coldfront-storage-plugin.git#0cc9bb5decfe6b53fab9dbc8afbf0721ee30eddf" }
 dependencies = [
     { name = "coldfront" },
     { name = "coldfront-utils" },
@@ -2413,7 +2413,7 @@ dependencies = [
 [[package]]
 name = "truenas-utils"
 version = "0.1.1"
-source = { git = "https://github.com/Tufts-Technology-Services/truenas-utils.git#38969c3e7c0679aa63e8cfd7e847ffd270feac76" }
+source = { git = "https://github.com/Tufts-Technology-Services/truenas-utils.git#88960c7de7fbf3403118f7e1fed4d71383ef2a50" }
 dependencies = [
     { name = "truenas-api-client" },
 ]
