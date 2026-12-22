@@ -554,7 +554,7 @@ dependencies = [
 [[package]]
 name = "coldfront-storage-plugin"
 version = "0.1.0"
-source = { git = "https://github.com/Tufts-Technology-Services/coldfront-storage-plugin.git#495f74b4e2c97f95bee67a1cced9d154a19eef5d" }
+source = { git = "https://github.com/Tufts-Technology-Services/coldfront-storage-plugin.git#2ac75877bd5bada9d984b676ac5f6f1fe4908ffb" }
 dependencies = [
     { name = "coldfront" },
     { name = "coldfront-utils" },
@@ -2422,7 +2422,7 @@ dependencies = [
 [[package]]
 name = "tufts-coldfront-plugins"
 version = "0.2.0"
-source = { git = "https://github.com/Tufts-Technology-Services/tufts-coldfront-plugins.git#8cb1a5c5d2a216ee7feefa14e894ccc5388c35d2" }
+source = { git = "https://github.com/Tufts-Technology-Services/tufts-coldfront-plugins.git#b54dc758533baefb217bf0d1e22c2dc5dbf3ec4f" }
 dependencies = [
     { name = "coldfront" },
     { name = "coldfront-billing" },
